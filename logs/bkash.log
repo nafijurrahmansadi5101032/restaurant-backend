@@ -1,0 +1,985 @@
+[2026-12-18 17:34:14,636] INFO bkash: Initiating bKash payment | order_id=29 restaurant_id=2 amount=20.00
+[2026-12-18 17:34:15,214] ERROR bkash: bKash create payment failed | order_id=29
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/bkash.py", line 162, in post
+    id_token = get_bkash_token()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/services/bkash.py", line 23, in get_bkash_token
+    data = response.json()
+           ^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+[2026-12-18 17:34:15,278] ERROR django.request: Bad Gateway: /api/public/payments/bkash/create/
+[2026-12-18 17:34:21,968] INFO bkash: Initiating bKash payment | order_id=30 restaurant_id=2 amount=20.00
+[2026-12-18 17:34:22,556] ERROR bkash: bKash create payment failed | order_id=30
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/bkash.py", line 162, in post
+    id_token = get_bkash_token()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/services/bkash.py", line 23, in get_bkash_token
+    data = response.json()
+           ^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+[2026-12-18 17:34:22,635] ERROR django.request: Bad Gateway: /api/public/payments/bkash/create/
+[2026-12-18 17:37:11,633] INFO bkash: Initiating bKash payment | order_id=31 restaurant_id=2 amount=20.00
+[2026-12-18 17:37:12,071] ERROR bkash: bKash create payment failed | order_id=31
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1116, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/bkash.py", line 162, in post
+    id_token = get_bkash_token()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/services/bkash.py", line 23, in get_bkash_token
+    data = response.json()
+           ^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/requests/models.py", line 1120, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Invalid control character at: line 4 column 158 (char 194)
+[2026-12-18 17:37:12,137] ERROR django.request: Bad Gateway: /api/public/payments/bkash/create/
+[2026-12-18 17:45:26,332] INFO bkash: Initiating bKash payment | order_id=32 restaurant_id=2 amount=20.00
+[2026-12-18 17:45:26,820] ERROR bkash: bKash create payment failed | order_id=32
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/bkash.py", line 162, in post
+    id_token = get_bkash_token()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/services/bkash.py", line 50, in get_bkash_token
+    raise BkashAPIError(
+restaurant_core.services.bkash.BkashAPIError: Invalid or unrecognized access credentials. Please make sure that you are using the correct access credentials issued by the Admin.
+
+[2026-12-18 17:45:26,843] ERROR django.request: Bad Gateway: /api/public/payments/bkash/create/
+[2026-12-18 17:45:30,294] INFO bkash: Initiating bKash payment | order_id=33 restaurant_id=2 amount=20.00
+[2026-12-18 17:45:30,788] ERROR bkash: bKash create payment failed | order_id=33
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/bkash.py", line 162, in post
+    id_token = get_bkash_token()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/services/bkash.py", line 50, in get_bkash_token
+    raise BkashAPIError(
+restaurant_core.services.bkash.BkashAPIError: Invalid or unrecognized access credentials. Please make sure that you are using the correct access credentials issued by the Admin.
+
+[2026-12-18 17:45:30,818] ERROR django.request: Bad Gateway: /api/public/payments/bkash/create/
+[2026-12-18 17:50:08,215] INFO bkash: Initiating bKash payment | order_id=34 restaurant_id=2 amount=40.00
+[2026-12-18 17:50:09,458] INFO bkash: bKash payment created | order_id=34 paymentID=TR0011qo6DxmP1797594609422
+[2026-12-18 17:51:46,755] INFO bkash: bKash callback received | order_id=34 paymentID=TR0011qo6DxmP1797594609422 status=cancel
+[2026-12-18 17:51:46,771] WARNING bkash: bKash callback not successful | order_id=34 paymentID=TR0011qo6DxmP1797594609422 status=cancel
+[2026-12-18 17:51:48,232] INFO bkash: bKash callback received | order_id=34 paymentID=TR0011qo6DxmP1797594609422 status=cancel
+[2026-12-18 17:51:48,242] WARNING bkash: bKash callback ignored (already processed) | order_id=34 order_status=CANCELLED payment_status=FAILED
+[2026-12-18 17:52:04,878] INFO bkash: Initiating bKash payment | order_id=35 restaurant_id=2 amount=40.00
+[2026-12-18 17:52:06,249] INFO bkash: bKash payment created | order_id=35 paymentID=TR0011IIODQUz1797594726201
+[2026-12-18 17:52:42,351] INFO bkash: bKash callback received | order_id=35 paymentID=TR0011IIODQUz1797594726201 status=failure
+[2026-12-18 17:52:42,366] WARNING bkash: bKash callback not successful | order_id=35 paymentID=TR0011IIODQUz1797594726201 status=failure
+[2026-12-18 17:53:10,132] INFO bkash: Initiating bKash payment | order_id=36 restaurant_id=2 amount=20.00
+[2026-12-18 17:53:11,575] INFO bkash: bKash payment created | order_id=36 paymentID=TR0011m7pK73D1797594791530
+[2026-12-18 17:54:02,016] INFO bkash: bKash callback received | order_id=36 paymentID=TR0011m7pK73D1797594791530 status=failure
+[2026-12-18 17:54:02,035] WARNING bkash: bKash callback not successful | order_id=36 paymentID=TR0011m7pK73D1797594791530 status=failure
+[2026-12-18 17:54:19,868] INFO bkash: Initiating bKash payment | order_id=37 restaurant_id=2 amount=20.00
+[2026-12-18 17:54:21,319] INFO bkash: bKash payment created | order_id=37 paymentID=TR0011htN8sFi1797594861218
+[2026-12-18 17:55:52,150] INFO bkash: bKash callback received | order_id=37 paymentID=TR0011htN8sFi1797594861218 status=failure
+[2026-12-18 17:55:52,158] WARNING bkash: bKash callback not successful | order_id=37 paymentID=TR0011htN8sFi1797594861218 status=failure
+[2026-12-18 17:56:04,915] INFO bkash: Initiating bKash payment | order_id=38 restaurant_id=2 amount=20.00
+[2026-12-18 17:56:06,259] INFO bkash: bKash payment created | order_id=38 paymentID=TR0011tQmZyOF1797594966203
+[2026-12-18 17:56:42,040] INFO bkash: bKash callback received | order_id=38 paymentID=TR0011tQmZyOF1797594966203 status=failure
+[2026-12-18 17:56:42,055] WARNING bkash: bKash callback not successful | order_id=38 paymentID=TR0011tQmZyOF1797594966203 status=failure
+[2026-12-18 21:05:48,790] INFO bkash: Initiating bKash payment | order_id=40 restaurant_id=2 amount=35.00
+[2026-12-18 21:05:50,265] INFO bkash: bKash payment created | order_id=40 paymentID=TR00112fWJN8Q1797606350185
+[2026-12-18 21:07:10,431] INFO bkash: bKash callback received | order_id=40 paymentID=TR00112fWJN8Q1797606350185 status=failure
+[2026-12-18 21:07:10,455] WARNING bkash: bKash callback not successful | order_id=40 paymentID=TR00112fWJN8Q1797606350185 status=failure
+[2026-12-18 21:14:22,256] INFO bkash: Initiating bKash payment | order_id=41 restaurant_id=2 amount=20.00
+[2026-12-18 21:14:23,533] INFO bkash: bKash payment created | order_id=41 paymentID=TR0011cSqRnDW1797606863441
+[2026-12-18 21:15:02,676] INFO bkash: bKash callback received | order_id=41 paymentID=TR0011cSqRnDW1797606863441 status=failure
+[2026-12-18 21:15:02,690] WARNING bkash: bKash callback not successful | order_id=41 paymentID=TR0011cSqRnDW1797606863441 status=failure
+[2026-12-18 21:15:20,652] INFO bkash: Initiating bKash payment | order_id=42 restaurant_id=2 amount=10.00
+[2026-12-18 21:15:21,901] INFO bkash: bKash payment created | order_id=42 paymentID=TR00118ovmzPO1797606921814
+[2026-12-18 21:15:43,673] INFO bkash: bKash callback received | order_id=42 paymentID=TR00118ovmzPO1797606921814 status=success
+[2026-12-18 21:15:45,573] INFO bkash: bKash payment completed | order_id=42 paymentID=TR00118ovmzPO1797606921814 trxID=DLI00QM1LU amount=10.00
+[2026-12-18 21:17:25,346] INFO bkash: Initiating bKash payment | order_id=43 restaurant_id=2 amount=60.00
+[2026-12-18 21:17:26,460] INFO bkash: bKash payment created | order_id=43 paymentID=TR00112wRBD9c1797607046389
+[2026-12-18 21:17:45,293] INFO bkash: bKash callback received | order_id=43 paymentID=TR00112wRBD9c1797607046389 status=success
+[2026-12-18 21:17:47,094] INFO bkash: bKash payment completed | order_id=43 paymentID=TR00112wRBD9c1797607046389 trxID=DLI30QM1LX amount=60.00
+[2026-12-19 19:31:45,045] INFO bkash: Initiating bKash payment | order_id=44 restaurant_id=2 amount=10.00
+[2026-12-19 19:31:46,260] INFO bkash: bKash payment created | order_id=44 paymentID=TR0011zLpVXf71797687106191
+[2026-12-19 19:32:17,659] INFO bkash: bKash callback received | order_id=44 paymentID=TR0011zLpVXf71797687106191 status=success
+[2026-12-20 18:38:14,741] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: restaurant_core_menuitem.display_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 73, in get
+    return Response(CategoryWithItemsSerializer(queryset, many=True).data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 818, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 736, in to_representation
+    return [
+           ^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2289, in _fetch_all
+    self._prefetch_related_objects()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 1515, in _prefetch_related_objects
+    prefetch_related_objects(self._result_cache, *self._prefetch_related_lookups)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2749, in prefetch_related_objects
+    obj_list, additional_lookups = prefetch_one_level(
+                                   ^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2905, in prefetch_one_level
+    ) = prefetcher.get_prefetch_querysets(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/fields/related_descriptors.py", line 840, in get_prefetch_querysets
+    for rel_obj in queryset:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1648, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: restaurant_core_menuitem.display_order
+[2026-12-20 18:38:14,824] ERROR django.request: Internal Server Error: /api/manage/menu-items/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: restaurant_core_menuitem.display_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 144, in get
+    return Response(MenuItemSerializer(queryset, many=True).data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 818, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 736, in to_representation
+    return [
+           ^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1648, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: restaurant_core_menuitem.display_order
+[2026-12-20 18:38:14,840] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: restaurant_core_menuitem.display_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 73, in get
+    return Response(CategoryWithItemsSerializer(queryset, many=True).data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 818, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 736, in to_representation
+    return [
+           ^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2289, in _fetch_all
+    self._prefetch_related_objects()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 1515, in _prefetch_related_objects
+    prefetch_related_objects(self._result_cache, *self._prefetch_related_lookups)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2749, in prefetch_related_objects
+    obj_list, additional_lookups = prefetch_one_level(
+                                   ^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2905, in prefetch_one_level
+    ) = prefetcher.get_prefetch_querysets(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/fields/related_descriptors.py", line 840, in get_prefetch_querysets
+    for rel_obj in queryset:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1648, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: restaurant_core_menuitem.display_order
+[2026-12-20 18:38:14,849] ERROR django.request: Internal Server Error: /api/manage/menu-items/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: restaurant_core_menuitem.display_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 144, in get
+    return Response(MenuItemSerializer(queryset, many=True).data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 818, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 736, in to_representation
+    return [
+           ^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1648, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: restaurant_core_menuitem.display_order
+[2026-12-20 18:38:27,486] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: restaurant_core_menuitem.display_order
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 83, in post
+    CategoryWithItemsSerializer(category).data,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 585, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 552, in to_representation
+    ret[field.field_name] = field.to_representation(attribute)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 736, in to_representation
+    return [
+           ^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 473, in __iter__
+    self._fetch_all()
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2287, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 131, in __iter__
+    results = compiler.execute_sql(
+              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1648, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: restaurant_core_menuitem.display_order
+[2026-12-21 17:02:19,865] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 93, in post
+    category = serializer.save(
+               ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 1020, in create
+    instance = ModelClass._default_manager.create(**validated_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 752, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 904, in save
+    self.save_base(
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 996, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1201, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1253, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2166, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1959, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
+[2026-12-21 17:04:21,688] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 93, in post
+    category = serializer.save(
+               ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 1020, in create
+    instance = ModelClass._default_manager.create(**validated_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 752, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 904, in save
+    self.save_base(
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 996, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1201, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1253, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2166, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1959, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
+[2026-12-21 17:11:39,720] ERROR django.request: Internal Server Error: /api/manage/categories/
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 43, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 631, in thread_handler
+    raise exc_info[1]
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 255, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 580, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 635, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 562, in func
+    return context.run(run_child)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/asgiref/sync.py", line 560, in run_child
+    return child()
+           ^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/restaurant_core/views/management.py", line 93, in post
+    category = serializer.save(
+               ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 210, in save
+    self.instance = self.create(validated_data)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/rest_framework/serializers.py", line 1020, in create
+    instance = ModelClass._default_manager.create(**validated_data)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 752, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 904, in save
+    self.save_base(
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 996, in save_base
+    updated = self._save_table(
+              ^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1201, in _save_table
+    results = self._do_insert(
+              ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/base.py", line 1253, in _do_insert
+    return manager._insert(
+           ^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/query.py", line 2166, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/models/sql/compiler.py", line 1959, in execute_sql
+    cursor.execute(sql, params)
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sadi/backend/restaurant-backend/venv/lib/python3.12/site-packages/django/db/backends/sqlite3/base.py", line 359, in execute
+    return super().execute(query, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: UNIQUE constraint failed: restaurant_core_category.restaurant_id, restaurant_core_category.name
